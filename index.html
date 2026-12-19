@@ -404,13 +404,20 @@
       .archive-card { flex-basis:min(86vw, 390px); grid-template-columns:1fr; min-height:0; }
       .archive-shot { height:310px; min-height:0; }
     }
+    .release-stats { margin-left:auto; flex:0 0 auto; text-align:right; color:var(--ink); font-size:13px; font-weight:800; line-height:1.5; }
+    .release-stats span { display:block; white-space:nowrap; }
+    .release-stats span:last-child { color:var(--accent); }
+    @media (max-width: 620px) {
+      .app-head.has-release-stats { flex-wrap:wrap; }
+      .release-stats { flex-basis:100%; }
+    }
   </style>
 </head>
 <body>
 <nav class="nav">
 <div class="wrap nav-inner">
 <a class="brand" href="#top"><span class="brand-mark"><img alt="김세진 프로필" src="Assets/Icons/Profile.png"/></span><span>김세진 Portfolio</span></a>
-<div class="nav-links"><a href="#philosophy">철학</a><a href="#responsibilities">담당 업무</a><a href="#contribution">기여</a><a href="#featured">대표 프로젝트</a><a href="#released">참여 프로젝트</a><a href="#work-videos">작업 영상</a><a href="#systems">게임 시스템</a><a href="#framework">패키지</a><a href="#contact">연락처</a></div>
+<div class="nav-links"><a href="#philosophy">철학</a><a href="#responsibilities">담당 업무</a><a href="#contribution">기여</a><a href="#indie-releases">개인 출시작</a><a href="#featured">대표 프로젝트</a><a href="#released">참여 프로젝트</a><a href="#work-videos">작업 영상</a><a href="#systems">게임 시스템</a><a href="#framework">패키지</a><a href="#contact">연락처</a></div>
 </div>
 </nav>
 <main id="top">
@@ -422,7 +429,8 @@
 <p class="hero-title-sub">빠른 구현, 쉽고 명확한 코드를 지향하는 Unity 클라이언트 개발자</p>
 <p class="hero-desc">코어 플레이와 MVP를 빠르게 구현하고, 쉽고 명확한 코드로 정리합니다. 자주 쓰는 시스템과 반복되는 구조를 시스템화하여 팀의 개발 속도와 질적 향상에 기여합니다.</p>
 <div class="hero-actions">
-<a class="btn primary" href="#featured">대표 프로젝트 보기</a>
+<a class="btn primary" href="#indie-releases">개인 출시작 보기</a>
+<a class="btn" href="#featured">대표 프로젝트 보기</a>
 <a class="btn" href="https://github.com/Lovescream" rel="noreferrer" target="_blank"><img alt="" class="btn-icon white-icon" src="Assets/Icons/Github.png"/>GitHub</a>
 <a class="btn" href="mailto:kyt2pik@gmail.com"><img alt="" class="btn-icon white-icon" src="Assets/Icons/Mail.png"/>Email</a>
 </div>
@@ -446,6 +454,31 @@
 <div class="sig"><b>Reusable Game Architecture</b><span>expandable</span></div>
 </div>
 </aside>
+</div>
+</section>
+<section id="indie-releases">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="eyebrow">Indie Releases &amp; Live Operations</div>
+<h2 class="section-title">개인 개발 · 출시 · 운영</h2>
+</div>
+<p class="section-lead">기획과 Unity 클라이언트 개발부터 Android 정식 출시, 출시 후 업데이트까지 직접 맡은 게임입니다.</p>
+</div>
+<div class="featured-grid">
+<article class="project-feature">
+<div class="app-head has-release-stats"><img alt="" class="app-icon app-icon-img" src="https://play-lh.googleusercontent.com/VkN5VIfg31p0Iby0Qh1lnqboPHsl7rEWq0i2c6mG1Nj2NM9mi0ZHzCKqgqum5CLjv0tRDmGyKEhTRrYucYQvLg=w128-h128" width="64" height="64" loading="lazy"/><div><h3 class="app-title" style="margin:0">배방구</h3><div class="app-role">Spirit Gate: Idle Maze Defense</div></div><div class="release-stats"><span>다운로드 1,000+ · 평점 4.0</span><span>수익 100만+</span></div></div>
+<p>정령과 룬을 배치해 적의 이동 경로를 만드는 방치형 미로 디펜스입니다. 배치가 공격 범위뿐 아니라 적이 걸어갈 길도 바꿉니다.</p>
+<div class="project-meta"><div><b>담당 역할</b>개인 개발 · Google Play 출시 · 출시 후 운영</div><div><b>핵심 구현</b>적 경로 계산 및 배치 미리보기 · 정령 성장 · 방치 보상</div><div><b>라이브 운영</b>Firebase 플레이 지표 확인 · AdMob 및 인앱 결제 연동 · 진행 데이터 저장 오류 수정</div></div>
+<div class="store-links"><a href="https://play.google.com/store/apps/details?id=com.blossom.pad" rel="noreferrer" target="_blank" aria-label="배방구 Google Play에서 보기"><img alt="" class="store-icon" src="Assets/Icons/PlayStore.png"/>Google Play</a></div>
+</article>
+<article class="project-feature">
+<div class="app-head"><img alt="" class="app-icon app-icon-img" src="https://play-lh.googleusercontent.com/u7mZnOI15sIRfSQtw9_ubB7zAGZENCoMJMU21TZ099zX8jW1SkdekDgXIgeuJ0TC77Ecaahpyb2tVUJ2Wn9n=w128-h128" width="64" height="64" loading="lazy"/><div><h3 class="app-title" style="margin:0">햄쥐마리우스</h3><div class="app-role">Hammarius: Hamster Hex Puzzle</div></div></div>
+<p>햄스터마다 이동 거리가 다른 육각형 퍼즐입니다. 햄스터와 이동 방향을 골라 보드의 해바라기씨를 모두 모읍니다.</p>
+<div class="project-meta"><div><b>담당 역할</b>개인 개발 · Google Play 출시 · 출시 후 운영</div><div><b>핵심 구현</b>캐릭터별 이동 규칙 · 스테이지 기믹과 클리어 판정 · 520개 스테이지</div><div><b>라이브 운영</b>출시 후 첫 챕터 구성을 조정하고 초반 아이템 튜토리얼을 개선</div></div>
+<div class="store-links"><a href="https://play.google.com/store/apps/details?id=com.blossom.hammarius" rel="noreferrer" target="_blank" aria-label="햄쥐마리우스 Google Play에서 보기"><img alt="" class="store-icon" src="Assets/Icons/PlayStore.png"/>Google Play</a></div>
+</article>
+</div>
 </div>
 </section>
 <section id="philosophy">
@@ -615,11 +648,11 @@
 <img alt="햄쥐마리우스 육각형 보드 퍼즐 플레이 화면" class="archive-shot" height="512" loading="lazy" src="Assets/Screenshots/Archive/HamsterMarius/main.png" width="275"/>
 <div class="archive-body">
 <span class="archive-kicker">Solo Development · Hex Puzzle</span>
-<h3>햄쥐마리우스</h3>
+<h3>햄쥐마리우스 · 초기 버전</h3>
 <span class="archive-period">2020.07 — 2020.08</span>
 <p class="archive-summary">육각형 보드에서 두 칸씩 이동하는 규칙과 제한 횟수 안에 목표를 모으는 퍼즐 구조를 설계했습니다.</p>
 <div class="archive-facts"><div><b>Content</b>8개 챕터 · 총 64개 스테이지 · 튜토리얼</div><div><b>Core</b>육각형 경로 · 클리어 판정 · 4개 아이템</div></div>
-<div class="archive-links"><a href="https://app.notion.com/p/blossom2/20d84edcd3b24a47a2936f62adcda180" rel="noreferrer" target="_blank">상세 기록</a></div>
+<div class="archive-links"><a href="https://app.notion.com/p/blossom2/20d84edcd3b24a47a2936f62adcda180" rel="noreferrer" target="_blank">상세 기록</a><a href="#indie-releases">정식 출시 버전 보기</a></div>
 </div>
 </article>
 <article class="archive-card">
